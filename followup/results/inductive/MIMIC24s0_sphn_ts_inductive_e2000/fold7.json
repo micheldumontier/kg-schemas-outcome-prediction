@@ -1,0 +1,1 @@
+{"run": "MIMIC24s0_sphn_ts_inductive_e2000", "fold": 7, "best_epoch": 738, "config": {"seed": 0, "layers": 3, "epochs": 2000, "protocol": "inductive-v1"}, "acc": 0.5827338129496403, "auc_weighted": 0.7819716562433731, "f1_macro": 0.5430141893556528}
