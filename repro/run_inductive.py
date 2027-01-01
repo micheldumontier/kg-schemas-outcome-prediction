@@ -93,6 +93,8 @@ def main():
                 acc = float((model(v).argmax(-1)==yv).float().mean())
             if acc > best:
                 best,best_state,best_epoch = acc,copy.deepcopy(model.state_dict()),epoch
+            if epoch % 200 == 0:
+                print(f'fold {k} epoch {epoch} loss {float(loss):.4f} val {acc:.3f} best {best:.3f}@{best_epoch}',flush=True)
         model.load_state_dict(best_state)
         model.eval()
         with torch.no_grad():
