@@ -41,6 +41,7 @@ Paths are relative to the repository root. Every results folder holds aggregate 
 | Released-term SPHN 2026.1 graph at 24, 48 and 72 h | `followup/kg/build_sphn_real.py`, `followup/kg/make_sphn_real.py`, the flags of `followup/kg/pilot_runs.sh` | `followup/results/mimic24/MIMIC{24,48,72}_sphn_real/` |
 | Label, ontology and hierarchy enrichments | `followup/kg/arm_runs.py`, `followup/kg/aggregate_arms.py` | `followup/results/mimic24/MIMIC24s{0,1,2}_arm_*/` |
 | Fold-wise standardisation | `repro/foldstd.py` (`run_rgcn.py --foldwise_std`), `followup/kg/foldwise_runs.sh`, `followup/kg/aggregate_foldwise.py` | `followup/results/foldwise/` |
+| Inductive 24 h evaluation (MIE 2027 revision) | `repro/run_inductive.py`, `followup/kg/inductive_runs.sh`, `followup/kg/aggregate_inductive.py` | `followup/results/inductive/` |
 | Calibration (slopes, Platt-recalibrated gradient boosting, Brier score, ECE) | `repro/calibration.py` (`run_rgcn.py` and `tabular_mimic.py` with `--calibration` and `--save_probs`), `followup/kg/calibration_slopes.py` | `followup/results/calibration/`, with per-fold Brier scores in `followup/results/foldwise/` |
 | Aneurysm-repair cohort | `followup/kg/make_aneurysm_subset.py`, `followup/kg/cohort_runs.py`, `followup/kg/aggregate_cohort.py` | `followup/results/cohort_aneurysm/` |
 
